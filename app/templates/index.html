@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1 class="h3">Welcome</h1>
+<div class="list-group">
+	<a class="list-group-item list-group-item-action" href="{{ url_for('main.transactions_list') }}">Transactions</a>
+	<a class="list-group-item list-group-item-action" href="{{ url_for('main.categories') }}">Categories</a>
+	<a class="list-group-item list-group-item-action" href="{{ url_for('main.budgets') }}">Budgets</a>
+	<a class="list-group-item list-group-item-action" href="{{ url_for('main.dashboard') }}">Dashboard</a>
+</div>
+{% endblock %}
